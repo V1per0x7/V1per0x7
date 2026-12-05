@@ -9,7 +9,7 @@
 
 Security engineer building tools that make application security work faster without making it careless. Currently building **VIPER**.
 
-A few things I actually believe which are proof before confidence, quality before coverage, and a **VIPER STANDARD** that isn't violated to ensure product quuality.
+A few things I actually believe which are proof before confidence, quality before coverage, and a **VIPER STANDARD** that isn't violated to ensure product quality.
 ## Featured project
 
 <h3><a href="https://github.com/V1per0x7/viper-cybersecurity-analyst">VIPER — Cybersecurity Analyst</a></h3>
