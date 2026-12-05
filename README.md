@@ -1,7 +1,9 @@
-working on GPU inference systems and speculative decoding.
+Working on GPU inference systems and speculative decoding.
 
-currently building WaveSpec (private for now) - mostly spending time on Triton/CUDA kernels, ragged verification, and exact speculative sampling under penalties. before this i was doing appsec and vulnerability tooling.
+Currently building **WaveSpec** (private), a lossless (`TV = 0`) speculative serving engine focused on heterogeneous ragged verification, Triton/CUDA kernels, exact in-graph sampling under penalties, and mixed-batch tail latency on A100 and L4. Previously worked in application security and automated vulnerability tooling.
 
-early A100 / L4 numbers:
+X: [@viperssec](https://x.com/viperssec)
 
-![wavespec benchmarks](assets/wavespec_systems_benchmark_deep.png)
+**WaveSpec · Early A100 / L4 Benchmarks**
+
+![WaveSpec Benchmarks](assets/wavespec_systems_benchmark_deep.png)
