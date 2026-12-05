@@ -1,44 +1,24 @@
-<h1 align="center">Viper</h1>
+<p align="center">
+  <img src="assets/wavespec_logo_banner.png" alt="WaveSpec — Adaptive Speculative Inference Engine" width="100%" />
+</p>
+
+### Systems & GPU Inference Engineering
+
+Building **WaveSpec** *(private)* — a lossless (`TV = 0`) adaptive speculative inference engine built from GPU memory-bandwidth physics up for mixed-traffic production serving.
+
+- **Current focus:** CUDA / Triton kernels, heterogeneous ragged Split-KV verification, exact in-graph speculative sampling under penalties, hardware roofline profiling, and tail-SLO burst scheduling.
+- **Previously:** Application security & autonomous vulnerability analysis (**VIPER**).
+- **Stack:** `CUDA` · `Triton` · `PyTorch` · `FlashInfer` · `Python` · `C++` · `Linux`
+
+---
+
+### WaveSpec · Live-Silicon Results (`Qwen2.5-7B-Instruct` BF16, A100-40GB & L4-24GB)
+
+- **Solo SWE Coding (A100):** `211.7 tok/s` (`4.72 ms/tok`) — **3.15× AR**, **2.35×** stock SGLang EAGLE-3, **1.56×** vLLM V1 EAGLE-3
+- **Mixed Concurrent Serving (`C=16`, 2 SWE + 14 Chat, A100):** **3.01×** faster coding stragglers (`19.02 → 6.31 ms/tok`), **1.64×** makespan (`4.55 → 2.77 s`), while short chat peers run **19.1% faster** (`7.70 → 6.23 ms/tok`)
+- **Active Penalties (`frequency_penalty > 0`, exact `TV = 0`):** **3.93× AR** on A100 (`4.38 ms/tok`) and **3.40× AR** on L4 (`18.52 ms/tok`) with verified `T = 0` & seeded `T = 0.8` parity, `0` OOM, `0` KV leaks
+- **Burst Arrival SLO (`500 ms` short / `4 s` long, A100):** `3/48` → **`39/48`** (`81.25%`)
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/V1per0x7?style=flat-square&label=followers">
-  <img src="https://komarev.com/ghpvc/?username=V1per0x7&style=flat-square&color=22c55e&label=profile+views">
+  <img src="assets/wavespec_systems_benchmark_deep.png" alt="WaveSpec Cross-GPU Systems Benchmark" width="100%" />
 </p>
-
-## About me
-
-Security engineer building tools that make application security work faster without making it careless. Currently building **VIPER**.
-
-A few things I actually believe which are proof before confidence, quality before coverage, and a **VIPER STANDARD** that isn't violated to ensure product quality.
-## Featured project
-
-<h3><a href="https://github.com/V1per0x7/viper-cybersecurity-analyst">VIPER — Cybersecurity Analyst</a></h3>
-
-A bounded, evidence first control plane for application security research and with its custom trained AI model on viper scans own data exclusive to researchers and still in early development phases.
-
-<p>
-  <img src="https://raw.githubusercontent.com/V1per0x7/viper-cybersecurity-analyst/main/assets/dashboard-overview.png" width="640" alt="VIPER dashboard">
-</p>
-
-## Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,docker,js,nodejs,linux,git,github,githubactions,cloudflare">
-</p>
-
-## Streak
-
-<p>
-  <img src="https://streak-stats.demolab.com/?user=V1per0x7&theme=dark&hide_border=true&background=00000000&ring=22c55e&fire=22c55e&currStreakLabel=22c55e">
-</p>
-
-## Recent activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/V1per0x7/V1per0x7/output/github-contribution-grid-snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/V1per0x7/V1per0x7/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
-<br><br>
-
-<p align="center"><sub>Currently caffeinated. Ask me about the time I spent an hour debugging a demo before realizing GitHub Codespaces itself was the bug.</sub></p>
