@@ -4,6 +4,6 @@ Currently building **WaveSpec** (private), a lossless (`TV = 0`) speculative ser
 
 X: [@viperssec](https://x.com/viperssec)
 
-**WaveSpec · Live-Silicon A100 / L4 Benchmarks (`Qwen2.5-7B` & `Qwen3-8B`)**
+**WaveSpec v1.2 · Live-Silicon A100 / L4 Benchmarks (`Qwen2.5-7B`, `Qwen3-8B` & `Qwen3-14B`)**
 
 ![WaveSpec Benchmarks](assets/wavespec_systems_benchmark_deep.png)
